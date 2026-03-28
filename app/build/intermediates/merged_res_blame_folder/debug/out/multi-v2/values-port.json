@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.abanoublotfy.bebocutpro.app-mergeDebugResources-2:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "/home/jules/.gradle/caches/transforms-3/90b341526cb935d6e36082fe64ac2de4/transformed/appcompat-1.6.1/res/values-port/values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

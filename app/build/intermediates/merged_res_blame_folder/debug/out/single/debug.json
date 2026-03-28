@@ -1,0 +1,82 @@
+[
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/xml_file_paths.xml.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/layout_fragment_settings.xml.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/drawable_gradient_button.xml.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/drawable/gradient_button.xml"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/mipmap-xxxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/layout_activity_splash.xml.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/layout_dialog_mode_selector.xml.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/layout/dialog_mode_selector.xml"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/layout_fragment_style_editor.xml.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/layout/fragment_style_editor.xml"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/layout_fragment_home.xml.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/font_tajawal.ttf.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/font/tajawal.ttf"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/drawable_ic_scissors.xml.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/drawable/ic_scissors.xml"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/layout_fragment_caption.xml.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/layout/fragment_caption.xml"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/xml_data_extraction_rules.xml.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/font_inter.ttf.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/font/inter.ttf"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/xml_backup_rules.xml.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/mipmap-xxxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/font_cairo.ttf.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/font/cairo.ttf"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/layout_item_caption_segment.xml.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/layout/item_caption_segment.xml"
+    },
+    {
+        "merged": "com.abanoublotfy.bebocutpro.app-merged_res-4:/navigation_nav_graph.xml.flat",
+        "source": "com.abanoublotfy.bebocutpro.app-main-6:/navigation/nav_graph.xml"
+    }
+]

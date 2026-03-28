@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_primary">#FF6B35</color>
+    <color name="accent_secondary">#FFE135</color>
+    <color name="background">#0D0D0D</color>
+    <color name="black">#000000</color>
+    <color name="caption_accent">#00E5FF</color>
+    <color name="card">#242424</color>
+    <color name="error">#FF1744</color>
+    <color name="success">#00C853</color>
+    <color name="surface">#1A1A1A</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="timeline_track">#2A2A2A</color>
+    <color name="track_audio">#00C853</color>
+    <color name="track_caption">#00E5FF</color>
+    <color name="track_music">#9C27B0</color>
+    <color name="track_video">#FF6B35</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="timeline_header_width">60dp</dimen>
+    <dimen name="timeline_track_height">60dp</dimen>
+    <string name="animation">التحريك</string>
+    <string name="api_keys">مفاتيح API</string>
+    <string name="app_name">BEBO Cut Caption PRO</string>
+    <string name="audio">صوت</string>
+    <string name="auto_generate">🎤 توليد تلقائي</string>
+    <string name="background_color">لون الخلفية</string>
+    <string name="caption">كابشن</string>
+    <string name="clips">مقاطع</string>
+    <string name="color">اللون</string>
+    <string name="correcting_text">جارٍ تصحيح النص بـ Gemini...</string>
+    <string name="credit">by Abanoub Lotfy Nakhil</string>
+    <string name="deepgram_api_key">مفتاح Deepgram API</string>
+    <string name="export">تصدير</string>
+    <string name="extracting_audio">جارٍ استخراج الصوت...</string>
+    <string name="filter">فلتر</string>
+    <string name="font">الخط</string>
+    <string name="format">الصيغة</string>
+    <string name="gemini_api_key">مفتاح Gemini API</string>
+    <string name="get_free_key">احصل على مفتاح مجاني</string>
+    <string name="mode_accurate">دقيق (Accurate)</string>
+    <string name="mode_fast">سريع (Fast)</string>
+    <string name="mode_perfect">مثالي (Perfect)</string>
+    <string name="new_project">+ مشروع جديد</string>
+    <string name="projects">المشاريع</string>
+    <string name="ratio">نسبة</string>
+    <string name="recognizing_speech">جارٍ التعرف على الكلام...</string>
+    <string name="resolution">الجودة</string>
+    <string name="settings">الإعدادات</string>
+    <string name="size">الحجم</string>
+    <string name="speed">سرعة</string>
+    <string name="status_connected">متصل</string>
+    <string name="status_disabled">غير مُفعَّل</string>
+    <string name="status_invalid">غير صحيح</string>
+    <string name="sticker">ستيكر</string>
+    <string name="syncing_time">جارٍ مزامنة التوقيت...</string>
+    <string name="tagline">احترف المونتاج والكابشن</string>
+    <string name="templates">القوالب</string>
+    <string name="test_connection">اختبار الاتصال</string>
+    <string name="trim">قص</string>
+    <style name="Base.Theme.BEBOCutCaptionPRO" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_primary</item>
+        <item name="colorSecondary">@color/accent_secondary</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+    <style name="Theme.BEBOCutCaptionPRO" parent="Base.Theme.BEBOCutCaptionPRO"/>
+    <style name="Theme.BEBOCutCaptionPRO.Splash" parent="Theme.BEBOCutCaptionPRO">
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>
