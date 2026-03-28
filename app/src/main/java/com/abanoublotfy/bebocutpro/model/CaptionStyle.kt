@@ -1,0 +1,2 @@
+package com.abanoublotfy.bebocutpro.model
+data class CaptionStyle(val fontName: String = "cairo", val fontSizeSp: Float = 24f, val textColorHex: String = "#FFFFFF", val strokeColorHex: String = "#000000", val strokeThickness: Float = 2f, val backgroundColorHex: String = "#00000000", val backgroundRadius: Float = 0f, val shadowColorHex: String = "#80000000", val shadowOffset: Float = 4f, val shadowBlur: Float = 4f, val position: String = "bottom", val animationStyle: String = "static")

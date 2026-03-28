@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.abanoublotfy.bebocutpro.app-mergeDebugResources-2:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "/home/jules/.gradle/caches/transforms-3/90b341526cb935d6e36082fe64ac2de4/transformed/appcompat-1.6.1/res/values-hdpi-v4/values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

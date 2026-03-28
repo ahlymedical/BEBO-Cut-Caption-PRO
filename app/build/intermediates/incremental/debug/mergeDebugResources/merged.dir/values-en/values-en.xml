@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="animation">Animation</string>
+    <string name="api_keys">API Keys</string>
+    <string name="app_name">BEBO Cut Caption PRO</string>
+    <string name="audio">Audio</string>
+    <string name="auto_generate">🎤 Auto Generate</string>
+    <string name="background_color">Background Color</string>
+    <string name="caption">Caption</string>
+    <string name="clips">Clips</string>
+    <string name="color">Color</string>
+    <string name="correcting_text">Correcting text with Gemini...</string>
+    <string name="credit">by Abanoub Lotfy Nakhil</string>
+    <string name="deepgram_api_key">Deepgram API Key</string>
+    <string name="export">Export</string>
+    <string name="extracting_audio">Extracting audio...</string>
+    <string name="filter">Filter</string>
+    <string name="font">Font</string>
+    <string name="format">Format</string>
+    <string name="gemini_api_key">Gemini API Key</string>
+    <string name="get_free_key">Get a free key</string>
+    <string name="mode_accurate">Accurate</string>
+    <string name="mode_fast">Fast</string>
+    <string name="mode_perfect">Perfect</string>
+    <string name="new_project">+ New Project</string>
+    <string name="projects">Projects</string>
+    <string name="ratio">Ratio</string>
+    <string name="recognizing_speech">Recognizing speech...</string>
+    <string name="resolution">Resolution</string>
+    <string name="settings">Settings</string>
+    <string name="size">Size</string>
+    <string name="speed">Speed</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_disabled">Disabled</string>
+    <string name="status_invalid">Invalid</string>
+    <string name="sticker">Sticker</string>
+    <string name="syncing_time">Syncing time...</string>
+    <string name="tagline">Master Editing and Captions</string>
+    <string name="templates">Templates</string>
+    <string name="test_connection">Test Connection</string>
+    <string name="trim">Trim</string>
+</resources>

@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.BEBOCutCaptionPRO" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_primary</item>
+        <item name="colorSecondary">@color/accent_secondary</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+    <style name="Theme.BEBOCutCaptionPRO" parent="Base.Theme.BEBOCutCaptionPRO" />
+    <style name="Theme.BEBOCutCaptionPRO.Splash" parent="Theme.BEBOCutCaptionPRO">
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>

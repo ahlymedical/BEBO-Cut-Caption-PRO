@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="background">#0D0D0D</color>
+    <color name="surface">#1A1A1A</color>
+    <color name="card">#242424</color>
+    <color name="timeline_track">#2A2A2A</color>
+    <color name="accent_primary">#FF6B35</color>
+    <color name="accent_secondary">#FFE135</color>
+    <color name="caption_accent">#00E5FF</color>
+    <color name="success">#00C853</color>
+    <color name="error">#FF1744</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="track_video">#FF6B35</color>
+    <color name="track_audio">#00C853</color>
+    <color name="track_caption">#00E5FF</color>
+    <color name="track_music">#9C27B0</color>
+</resources>
